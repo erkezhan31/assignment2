@@ -1,0 +1,268 @@
+
+body { 
+ background: linear-gradient(135deg, #a0e7df, #23605f); 
+    background-attachment: fixed; 
+    color: #333; }
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    line-height: 1.6;
+    font-family: "Snell Roundhand", cursive;
+      font-size: 18px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+
+.header-section {
+    background: #33497b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#navbar {
+    margin-top: 15px;
+}
+.profile-photo {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #0a73ac;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.schedule-table tr:hover {
+    background-color: #778a9f; 
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+.custom-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    background: linear-gradient(45deg, #ff6f61, #d84315);
+    color: rgb(100, 17, 17);
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.nav-link {
+    color: rgb(12, 134, 130);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #05a993;
+    text-decoration: underline;
+}
+
+.animals-section {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.08); 
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+
+.animals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  align-items: start;
+  margin-top: 12px;
+  padding: 6px;
+}
+
+.animal-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,250,250,0.92));
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.animal-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  transition: transform 0.35s ease;
+}
+
+/* подпись */
+.animal-caption {
+  padding: 12px;
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.3;
+  background: transparent;
+}
+
+.animal-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+.animal-card:hover .animal-img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+  .animal-img {
+    height: 140px;
+  }
+  .animal-caption {
+    font-size: 0.9rem;
+  }
+}
+
+.content-section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.section-heading {
+    color: #2980b9;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.list-style {
+    list-style-type: none;
+    padding: 0;
+}
+
+.list-style li {
+    background: #ecf0f1;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.profile-photo {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #02003f;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.custom-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 20px;
+    background: #c30b2d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background: #7e9e8b;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule-table th, .schedule-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.schedule-table th {
+    background: #cbd2ce;
+    color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #34495e;
+}
+
+.form-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.submit-btn {
+    background: #2980b9;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #1f6aa5;
+}
+
+.footer-bg {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.mood-text {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 20px;
+}

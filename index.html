@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+   <title>My First Webpage with CSS</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   <header id="top-banner" class="header-section">
+      <h1 class="main-title">Erkezhan Baizakova</h1>
+      <h2 class="group-name">Group: SE2423</h2>
+      <nav id="navbar">
+         <a class="nav-link" href="#about">About</a>
+         <a class="nav-link" href="#hobby">Hobbies</a>
+         <a class="nav-link" href="#sites">Sites</a>
+         <a class="nav-link" href="#schedule">Schedule</a>
+         <a class="nav-link" href="#form">Form</a>
+      </nav>
+   </header>
+
+
+   <section id="about" class="content-section">
+      <h3 class="section-heading">About Me</h3>
+      <p class="paragraph-text">I am a second year student, interested in web presentations</p>
+      <img src="myphoto.jpg" alt="My photo" class="profile-photo">
+   </section>
+
+
+   <section id="hobby" class="content-section">
+      <h3 class="section-heading">My Hobby</h3>
+      <ol class="list-style">
+         <li>Reading</li>
+         <li>Sport</li>
+         <li>Programming</li>
+      </ol>
+   </section>
+
+
+   <section id="sites" class="content-section">
+      <h3 class="section-heading">My Favorite Sites</h3>
+      <ul class="list-style">
+         <li><a href="https://www.google.com" target="_blank">Google</a></li>
+         <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+         <li><a href="https://github.com" target="_blank">GitHub</a></li>
+      </ul>
+      <p><a href="https://github.com/erkezhan31" target="_blank">My GitHub</a></p>
+   </section>
+
+
+<section id="animals" class="content-section animals-section">
+  <h3 class="section-heading">My Favorite Animals</h3>
+
+  <div class="animals-grid">
+    <figure class="animal-card">
+      <img src="Vita.jpg"
+           alt="Cute cat sitting" class="animal-img">
+      <figcaption class="animal-caption">
+        <strong>Cat</strong><br>
+        Curious and cuddly.
+      </figcaption>
+    </figure>
+
+    <figure class="animal-card">
+      <img src="Isma.jpg"
+           alt="Friendly dog portrait" class="animal-img">
+      <figcaption class="animal-caption">
+        <strong>Dog</strong><br>
+        Loyal and playful.
+      </figcaption>
+    </figure>
+
+    <figure class="animal-card">
+      <img src="Sanich.jpg"
+           alt="Dolphin jumping out of water" class="animal-img">
+      <figcaption class="animal-caption">
+        <strong>Penguin</strong><br>
+        Smart and free.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+
+   <div class="button-container">
+      <button class="custom-btn">Click Me</button>
+   </div>
+
+   <section id="schedule" class="content-section">
+      <h3 class="section-heading">My Day List Subject</h3>
+      <table class="schedule-table">
+         <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>
+         </tr>
+         <tr>
+            <td>Web Development</td>
+            <td>Monday</td>
+            <td>10:00</td>
+         </tr>
+         <tr>
+            <td>Mathematics</td>
+            <td>Wednesday</td>
+            <td>14:00</td>
+         </tr>
+         <tr>
+            <td>English</td>
+            <td>Friday</td>
+            <td>09:00</td>
+         </tr>
+      </table>
+   </section>
+
+ 
+   <p class="mood-text">I feel good every day😊✨💻</p>
+
+
+   <section id="form" class="content-section">
+      <h3 class="section-heading">Form</h3>
+      <form id="user-form">
+         <label for="name">Name:</label>
+         <input class="form-input" type="text" id="name" name="name"><br><br>
+
+         <label for="email">Email:</label>
+         <input class="form-input" type="email" id="email" name="email"><br><br>
+
+         <label for="color">Favorite Color:</label>
+         <input class="form-input" type="color" id="color" name="color"><br><br>
+
+         <button class="submit-btn" type="submit">Submit</button>
+      </form>
+   </section>
+
+
+   <footer id="footer-container" class="footer-bg">
+      <p>© 2025 Erkezhan Baizakova</p>
+   </footer>
+
+</body>
+</html>
